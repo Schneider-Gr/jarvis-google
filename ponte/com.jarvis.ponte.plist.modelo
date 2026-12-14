@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.jarvis.ponte</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/opt/homebrew/bin/node</string>
+    <string>/Users/SEU-USUARIO/Developer/jarvis/out/ponte/ponte/servidor.js</string>
+  </array>
+  <key>WorkingDirectory</key><string>/Users/SEU-USUARIO/Developer/jarvis</string>
+  <key>RunAtLoad</key><true/>
+  <key>KeepAlive</key><true/>
+  <key>StandardOutPath</key><string>/tmp/jarvis-ponte.log</string>
+  <key>StandardErrorPath</key><string>/tmp/jarvis-ponte.log</string>
+</dict>
+</plist>

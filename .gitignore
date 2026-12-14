@@ -1,0 +1,15 @@
+node_modules
+out
+dist
+.env
+.DS_Store
+
+# Ponte do celular: credenciais e código de pareamento (hashes) nunca vão para o repositório
+ponte/credenciais.json
+ponte/codigo.json
+logs/
+
+# backups de edição e artefatos locais
+*.bak-*
+*.bak
+.claude/settings.local.json

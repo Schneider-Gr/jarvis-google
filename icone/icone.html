@@ -1,0 +1,23 @@
+<!doctype html><html><head><style>
+html,body{margin:0;width:1024px;height:1024px;background:transparent}
+.sq{position:absolute;left:100px;top:100px;width:824px;height:824px;border-radius:185px;
+background:radial-gradient(circle at 50% 35%,#2a0d5c 0%,#12062a 55%,#07030f 100%);
+box-shadow:0 20px 40px rgba(0,0,0,.45), inset 0 0 0 3px rgba(167,139,250,.25);overflow:hidden}
+.c{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);border-radius:50%}
+.glow{width:760px;height:760px;background:radial-gradient(circle,rgba(124,58,237,.55) 30%,transparent 68%);filter:blur(20px)}
+.anel{width:640px;height:640px;background:conic-gradient(from 20deg,#7c3aed,#c084fc,#7c3aed,#3b0764,#7c3aed);
+-webkit-mask:radial-gradient(circle,transparent 56%,#000 57.5%,#000 69%,transparent 70.5%);filter:drop-shadow(0 0 18px #7c3aed)}
+.miolo{width:470px;height:470px;background:radial-gradient(circle at 50% 40%,#2e1065,#0b0618);box-shadow:0 0 0 5px rgba(192,132,252,.85),0 0 40px #7c3aed}
+svg{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)}
+.nuc{width:170px;height:170px;background:radial-gradient(circle,#fff 0%,#f5f3ff 22%,#c084fc 48%,#7c3aed 70%,transparent 74%);
+box-shadow:0 0 60px #c084fc,0 0 120px #7c3aed}
+</style></head><body><div class="sq">
+<div class="c glow"></div><div class="c anel"></div><div class="c miolo"></div>
+<svg width="470" height="470" viewBox="0 0 470 470"><g id="t"></g>
+<circle cx="235" cy="235" r="150" fill="none" stroke="#c084fc" stroke-width="14" stroke-dasharray="180 55" stroke-linecap="round" style="filter:drop-shadow(0 0 8px #7c3aed)"/>
+<circle cx="235" cy="235" r="105" fill="none" stroke="#e9d5ff" stroke-width="8" stroke-dasharray="26 16"/></svg>
+<div class="c nuc"></div></div>
+<script>const g=document.getElementById('t');for(let i=0;i<60;i++){const a=i*6*Math.PI/180,r1=i%5?200:188,r2=222;
+const l=document.createElementNS('http://www.w3.org/2000/svg','line');l.setAttribute('x1',235+r1*Math.cos(a));l.setAttribute('y1',235+r1*Math.sin(a));
+l.setAttribute('x2',235+r2*Math.cos(a));l.setAttribute('y2',235+r2*Math.sin(a));l.setAttribute('stroke','rgba(196,181,253,.8)');l.setAttribute('stroke-width',i%5?4:7);g.appendChild(l)}</script>
+</body></html>

@@ -1,0 +1,1 @@
+do shell script "export PATH=/opt/homebrew/bin:$PATH; cd ~/Developer/jarvis && pkill -f 'Developer/jarvis/node_modules/electron' ; npm run jarvis > /tmp/jarvis.log 2>&1 &"
